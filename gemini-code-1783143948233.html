@@ -66,19 +66,18 @@
             background-color: #4a5568;
         }
 
-        /* 이미지 임시 박스 */
-        .image-placeholder {
-            background-color: #e2e8f0;
-            border: 2px dashed #cbd5e0;
-            border-radius: 6px;
-            height: 250px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #4a5568;
-            font-weight: bold;
-            margin: 15px 0;
-            text-align: center;
+        /* 이미지 스타일 (수정됨) */
+        .hero-image-container {
+            border: 1px solid #e6e2dd;
+            border-radius: 8px;
+            overflow: hidden; /* 테두리 밖으로 이미지 안 나가게 */
+            margin: 15px 0 20px 0;
+            background-color: #e2e8f0; /* 로딩 전 배경색 */
+        }
+        .hero-image {
+            width: 100%;
+            height: auto;
+            display: block; /* 하단 여백 제거 */
         }
 
         /* 1. 첫 화면 (Hero) */
@@ -87,7 +86,7 @@
             background: #ffffff;
             border: 1px solid #e6e2dd;
             border-radius: 8px;
-            padding: 30px 20px;
+            padding: 30px 20px 20px 20px; /* 하단 패딩 조정 */
             margin-bottom: 20px;
         }
         .hero .store-type {
@@ -273,8 +272,9 @@
         <p class="main-title">울릉도 자연이 키운 특별한 고기 맛, '공주식당'에서 만나보세요</p>
         <p class="sub-title">정직한 가격과 친절한 서비스는 덤</p>
         
-        <div class="image-placeholder">
-            내 사진으로 교체<br>(식당 전경 또는 대표 메뉴 사진)
+        <!-- 이미지 영역 (수정됨) -->
+        <div class="hero-image-container">
+            <img src="Gemini_Generated_Image_p5gs86p5gs86p5gs.png" alt="공주식당 내부 전경과 약소고기 구이 상차림" class="hero-image">
         </div>
 
         <div class="btn-group">
